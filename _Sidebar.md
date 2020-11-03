@@ -14,6 +14,9 @@ Usage
 1. [[Initialisation|u.Initialisation]]
 2. [[Interstitials|u.Interstitials]]
 3. [[Rewarded Video|u.Rewarded Video]]
+4. [[Banner Ads|u.Banner Ads]]
+5. [[Offerwall|u.Offerwall]]
+6. [[Errors|u.Errors]]
 
 
 --- 
